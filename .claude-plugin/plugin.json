@@ -1,0 +1,17 @@
+{
+  "name": "navi",
+  "version": "0.1.0-beta.3",
+  "description": "Explore your Navi career profile, saved assessment and real opportunities; authorized Navi operators can preview evidence-based candidate matches.",
+  "author": {
+    "name": "Navi AI",
+    "url": "https://www.joinnavi.com"
+  },
+  "homepage": "https://www.joinnavi.com",
+  "keywords": [
+    "career",
+    "assessment",
+    "jobs",
+    "navi"
+  ],
+  "license": "MIT"
+}

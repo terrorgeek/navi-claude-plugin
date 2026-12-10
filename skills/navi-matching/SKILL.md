@@ -24,6 +24,8 @@ A useful response contains, in order:
 3. Employer details that need clarification and the returned operator next steps.
 4. A clear statement that nothing was saved, sent, or submitted.
 
+Present reported skills, role interests and job requirements as human-readable evidence. Retrieval distances, vector-search diagnostics and canonical evidence keys are internal grounding metadata; do not include them in the default user-facing explanation or describe distance as a qualification.
+
 Keep the meaning of missing information exactly as returned. A missing work schedule concerns the role's working hours or shifts, not interview appointments. Resume evidence describes reported skills, not verified credentials. Do not add qualifications, certainty, candidates or scores, and do not present a career direction as an open role.
 
 Empty retrieval, insufficient evidence, an unavailable service, and a denied request are different outcomes. When the result is empty, preserve its actual summary, employer gaps and next steps; never fill a shortlist with general knowledge. When information is insufficient, explain the returned issue and direct the operator to improve the current Navi records before another preview. If the tool is unavailable, say that the service is unavailable; example data is not a fallback.

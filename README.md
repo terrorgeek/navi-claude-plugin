@@ -1,4 +1,4 @@
-# Navi AI 0.1.0-beta.3
+# Navi AI 0.1.0-beta.5
 
 ![Navi AI](assets/navi-logo.png)
 
@@ -9,6 +9,8 @@ Explore your career with Navi in Claude web and Claude Desktop. Connect your own
 Install this plugin through Claude, open its Connectors tab, connect Navi at https://mcp.joinnavi.com/mcp and approve only the permissions you need. A Navi account is required; workspace controls may govern availability. No local runtime or API key is required.
 
 Ask naturally: “Continue my saved assessment,” “Help me explore careers,” or “Find real jobs based on my profile.” Read saved progress with navi_read_assessment. Saving answers, revising, requesting reports and resuming use navi_assessment; choices use navi_select_careers. Answers and choices require your input or explicit confirmation. Career guidance and match scores are not verified qualifications or hiring probabilities. Empty job results are reported honestly.
+
+Use Save & continue to save your answer and see the next question in the same assessment view. Saved answers can be expanded and edited. To switch to typed or dictated answers in Claude, choose Continue in Claude chat and approve or send the proposed message if asked. Claude reads your saved session before saving a chat answer.
 
 ## Data and preview limits
 
